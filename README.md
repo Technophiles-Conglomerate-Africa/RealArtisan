@@ -70,6 +70,7 @@ Real Artisan is part of [Technophiles Conglomerate Africa](https://github.com/Te
 
 * Website: [https://technophilesafrica.com/real-artisan](https://technophilesafrica.com/real-artisan)
 * Enquiries: contact@technophilesafrica.com
-* Founder: Perminus Nyangena, perminus@technophilesafrica.com
+* Founder: [Perminus Nyangena](https://perminusnyangena.com), perminus@technophilesafrica.com
 * Phone and WhatsApp: +254 722 714 516
+
 <p align="center"><a href="https://technophilesafrica.com"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/technophiles_official_logo.png" alt="Technophiles Conglomerate Africa logo" width="260"></a></p>
